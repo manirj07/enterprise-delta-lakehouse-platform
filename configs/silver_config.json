@@ -1,0 +1,20 @@
+[
+    {
+      "table_name": "market_prices",
+      "bronze_path": "s3a://lakehouse/bronze/market_prices",
+      "silver_path": "s3a://lakehouse/silver/market_prices",
+      "partition_column": "trade_date"
+    },
+    {
+      "table_name": "company_reference",
+      "bronze_path": "s3a://lakehouse/bronze/company_reference",
+      "silver_path": "s3a://lakehouse/silver/company_reference",
+      "partition_column": "country"
+    },
+    {
+      "table_name": "portfolio_holdings",
+      "bronze_path": "s3a://lakehouse/bronze/portfolio_holdings",
+      "silver_path": "s3a://lakehouse/silver/portfolio_holdings",
+      "partition_column": "portfolio_id"
+    }
+  ]

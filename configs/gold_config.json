@@ -1,0 +1,6 @@
+[
+    {
+      "table_name": "portfolio_valuation",
+      "gold_path": "s3a://lakehouse/gold/portfolio_valuation"
+    }
+  ]

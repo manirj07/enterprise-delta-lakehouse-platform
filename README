@@ -1,0 +1,18 @@
+Enterprise Delta Lakehouse Platform
+
+Tech Stack:
+- PySpark
+- Delta Lake
+- Kafka
+- MinIO
+- PostgreSQL
+- FastAPI
+- Docker
+
+Features:
+- Bronze/Silver/Gold Architecture
+- Incremental MERGE Processing
+- Data Quality Framework
+- ML Feature Engineering
+- Kafka Streaming
+- API Serving Layer

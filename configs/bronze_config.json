@@ -1,0 +1,17 @@
+[
+    {
+      "table_name": "market_prices",
+      "source_file": "/data/raw/market_prices.csv",
+      "target_path": "s3a://lakehouse/bronze/market_prices"
+    },
+    {
+      "table_name": "company_reference",
+      "source_file": "/data/raw/company_reference.csv",
+      "target_path": "s3a://lakehouse/bronze/company_reference"
+    },
+    {
+      "table_name": "portfolio_holdings",
+      "source_file": "/data/raw/portfolio_holdings.csv",
+      "target_path": "s3a://lakehouse/bronze/portfolio_holdings"
+    }
+  ]

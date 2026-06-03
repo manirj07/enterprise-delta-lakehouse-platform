@@ -1,0 +1,4 @@
+trade_date,symbol,open_price,close_price,volume
+2026-05-21,AAPL,195,205,1300000
+2026-05-22,MSFT,430,435,900000
+2026-05-22,GOOG,182,185,750000

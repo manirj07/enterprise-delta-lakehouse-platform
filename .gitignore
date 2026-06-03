@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# MinIO Data
+minio-data/
+
+# PostgreSQL Data
+postgres-data/
+
+# Spark Logs
+logs/
+
+# Checkpoints
+checkpoints/
+
+# Environment Files
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
