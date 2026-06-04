@@ -1,20 +1,144 @@
-Enterprise Delta Lakehouse Platform
+# Enterprise Delta Lakehouse Platform
 
-Tech Stack:
-- PySpark
-- Delta Lake
-- Kafka
-- MinIO
-- PostgreSQL
-- FastAPI
-- Docker
+## Overview
 
-Features:
-- Bronze/Silver/Gold Architecture
-- Incremental MERGE Processing
-- Data Quality Framework
-- ML Feature Engineering
-- Kafka Streaming
-- API Serving Layer
+This project demonstrates an enterprise-scale Data Lakehouse Platform built using PySpark, Delta Lake, Kafka, PostgreSQL, FastAPI, and Docker.
 
-## GitHub Pull Test
+The platform implements Medallion Architecture (Bronze, Silver, Gold) and supports both batch and streaming data processing patterns.
+
+## Architecture
+
+Raw Data Sources
+(SAP / MySQL / APIs / Streaming Events)
+
+↓
+
+Bronze Layer
+
+* Raw ingestion
+* Immutable storage
+* Auditability
+
+↓
+
+Silver Layer
+
+* Data cleansing
+* Deduplication
+* Data quality validation
+* Schema enforcement
+
+↓
+
+Gold Layer
+
+* Business KPIs
+* Analytics datasets
+* ML-ready features
+
+↓
+
+Serving Layer
+
+* PostgreSQL
+* FastAPI
+
+↓
+
+Consumers
+
+* Dashboards
+* Analytics Applications
+* AI / ML Workloads
+
+---
+
+## Key Features
+
+### Batch Processing
+
+* Config-driven ingestion framework
+* Bronze/Silver/Gold architecture
+* Delta Lake ACID transactions
+* Incremental processing
+
+### Data Quality Framework
+
+* Null handling
+* Deduplication
+* Validation rules
+* Quarantine tables
+* Audit columns
+
+### Incremental Processing
+
+* Delta MERGE operations
+* CDC-style updates
+* Upsert logic
+
+### Streaming Architecture
+
+* Kafka event streaming
+* Spark Structured Streaming
+* Checkpointing
+* Real-time Delta ingestion
+
+### AI / ML Integration
+
+* Feature engineering pipelines
+* ML-ready datasets
+* Analytics feature store
+
+### API Layer
+
+* FastAPI
+* PostgreSQL serving layer
+* REST endpoints
+
+---
+
+## Technology Stack
+
+* Apache Spark
+* Delta Lake
+* Kafka
+* PostgreSQL
+* FastAPI
+* Docker
+* MinIO
+* PySpark
+* Python
+
+---
+
+## Project Structure
+
+enterprise-delta-lakehouse-platform
+
+├── jobs/
+
+├── configs/
+
+├── api/
+
+├── dags/
+
+├── data/
+
+├── docker-compose.yml
+
+├── README.md
+
+└── requirements.txt
+
+---
+
+## Future Enhancements
+
+* Apache Airflow orchestration
+* CI/CD pipelines
+* AWS deployment
+* Databricks integration
+* Feature Store implementation
+* Monitoring & Observability
+* Data Catalog Integration
